@@ -6,11 +6,11 @@
 ## Email
 
 ### Mailgun
-
+  * info@psql.it
 
 
 
 
 ## Links
 
-Configurazione email [mailgune](https://documentation.mailgun.com/docs/mailgun/user-manual/domains/#custom-domains)
+Configurazione email [mailgun](https://documentation.mailgun.com/docs/mailgun/user-manual/domains/#custom-domains)
