@@ -5,12 +5,11 @@
 
 ## Email
 
+Configurazione email su [mailgun](https://documentation.mailgun.com/docs/mailgun/user-manual/domains/#custom-domains)
+
 **Mailgun**
   * info@psql.it
 
+**Slack**
 
-
-
-## Links
-
-Configurazione email [mailgun](https://documentation.mailgun.com/docs/mailgun/user-manual/domains/#custom-domains)
+@TODO
